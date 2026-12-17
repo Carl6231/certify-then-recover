@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: Please cite this software if you use it in your research.
+type: software
+title: 'Certify-then-Recover: Certifying and recovering spatial cell mixing from virtual immunostains
+  through probability-based tissue verification'
+version: 1.0.0
+repository-code: https://github.com/Carl6231/certify-then-recover
+license: MIT
+authors:
+- family-names: Li
+  given-names: Zhenhan
+  orcid: https://orcid.org/0009-0006-7203-0171
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+  email: lizhenhan20@gmail.com
+- family-names: Zeng
+  given-names: Zhi
+  orcid: https://orcid.org/0009-0000-1599-2717
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+- family-names: Chen
+  given-names: Jinyu
+  orcid: https://orcid.org/0009-0003-3148-6832
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+- family-names: Tang
+  given-names: Cheng
+  orcid: https://orcid.org/0009-0007-8786-589X
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+- family-names: Ma
+  given-names: Boyuan
+  orcid: https://orcid.org/0009-0004-8332-1789
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+- family-names: Ruan
+  given-names: Wentao
+  orcid: https://orcid.org/0009-0006-2617-8909
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+- family-names: Chen
+  given-names: Liangcheng
+  orcid: https://orcid.org/0009-0007-0855-7435
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+- family-names: Chen
+  given-names: Yuxiang
+  orcid: https://orcid.org/0009-0007-6394-6927
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+- family-names: Hao
+  given-names: Jian
+  orcid: https://orcid.org/0009-0008-9625-4780
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+  email: haojian@gzhmu.edu.cn
+- family-names: Zhou
+  given-names: Xianhu
+  orcid: https://orcid.org/0009-0002-5420-0190
+  affiliation: The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China
+  email: zhouxianhu@gzhmu.edu.cn
+abstract: Certify-then-Recover bounds spatial mixing on a fixed tissue graph under cell classification
+  errors. When the sign remains uncertain, it estimates mixing by probability sampling of whole regions
+  of interest. The software includes Graph-PPI, e-value confidence intervals, derived tables and figure
+  scripts.
+keywords:
+- virtual immunostaining
+- spatial cell mixing
+- computational pathology
+- partial identification
+- conformal prediction
+- probability sampling
+- prediction-powered inference
+- e-values

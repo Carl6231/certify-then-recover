@@ -1,0 +1,78 @@
+{
+  "title": "Certify-then-Recover: Certifying and recovering spatial cell mixing from virtual immunostains through probability-based tissue verification",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Li, Zhenhan",
+      "orcid": "0009-0006-7203-0171",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Zeng, Zhi",
+      "orcid": "0009-0000-1599-2717",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Chen, Jinyu",
+      "orcid": "0009-0003-3148-6832",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Tang, Cheng",
+      "orcid": "0009-0007-8786-589X",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Ma, Boyuan",
+      "orcid": "0009-0004-8332-1789",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Ruan, Wentao",
+      "orcid": "0009-0006-2617-8909",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Chen, Liangcheng",
+      "orcid": "0009-0007-0855-7435",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Chen, Yuxiang",
+      "orcid": "0009-0007-6394-6927",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Hao, Jian",
+      "orcid": "0009-0008-9625-4780",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    },
+    {
+      "name": "Zhou, Xianhu",
+      "orcid": "0009-0002-5420-0190",
+      "affiliation": "The Second Affiliated Hospital of Guangzhou Medical University, Guangzhou 510260, China"
+    }
+  ],
+  "description": "Certify-then-Recover bounds spatial mixing on a fixed tissue graph under cell classification errors. When the sign remains uncertain, it estimates mixing by probability sampling of whole regions of interest. The software includes Graph-PPI, e-value confidence intervals, derived tables and figure scripts. Zhenhan Li and Zhi Zeng contributed equally. Jian Hao and Xianhu Zhou are the corresponding authors. The Guangdong Basic and Applied Basic Research Foundation supported this work (grant 2026A1515012941).",
+  "keywords": [
+    "virtual immunostaining",
+    "spatial cell mixing",
+    "computational pathology",
+    "partial identification",
+    "conformal prediction",
+    "probability sampling",
+    "prediction-powered inference",
+    "e-values"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Carl6231/certify-then-recover",
+      "relation": "isIdenticalTo",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "certify-then-recover"
+version = "1.0.0"
+description = "Partial identification and probability-based verification of spatial cell mixing"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+    {name = "Zhenhan Li", email = "lizhenhan20@gmail.com"},
+    {name = "Zhi Zeng"},
+    {name = "Jinyu Chen"},
+    {name = "Cheng Tang"},
+    {name = "Boyuan Ma"},
+    {name = "Wentao Ruan"},
+    {name = "Liangcheng Chen"},
+    {name = "Yuxiang Chen"},
+    {name = "Jian Hao", email = "haojian@gzhmu.edu.cn"},
+    {name = "Xianhu Zhou", email = "zhouxianhu@gzhmu.edu.cn"},
+]
+dependencies = ["numpy>=1.24", "scipy>=1.10", "pandas>=2.0", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+full = ["shapely>=2.0", "scikit-learn>=1.2"]
+test = ["pytest>=7"]
+
+[project.urls]
+Repository = "https://github.com/Carl6231/certify-then-recover"
+
+[tool.setuptools.packages.find]
+where = ["src"]

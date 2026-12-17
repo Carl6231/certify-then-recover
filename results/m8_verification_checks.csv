@@ -1,0 +1,208 @@
+check,n,max_abs_error,tolerance,violations,passed,rule,f,ht_eb_opt_coverage,ht_eb_opt_width,ht_eb_opt_empty,ht_eb_opt_bias_detection,ht_eb_opt_sign_detection,ht_eb_opt_sign_recovery,ht_eb_opt_wrong_sign
+2^n_paired_signed_support,64,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_probability_mass,64,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_patient_predictability,384,2.220446049250313e-16,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_HT_signed_identity,384,2.7755575615628914e-17,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_HT_unbiased,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_HT_Vhat_unbiased,384,1.640596939713173e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_HT_bracket,384,3.3860142066490656e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_fixed_signed_identity,384,2.7755575615628914e-17,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_fixed_unbiased,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_fixed_Vhat_unbiased,384,6.970551760310858e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_fixed_bracket,384,7.064254780100865e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_adaptive_signed_identity,384,5.551115123125783e-17,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_adaptive_unbiased,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_adaptive_Vhat_unbiased,384,7.612708613448024e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_adaptive_bracket,384,8.510563537537583e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_zero_mean_one,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_zero_noncoverage_excess,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_control_mean_one,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_control_noncoverage_excess,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_mix_mean_one,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_mix_noncoverage_excess,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_cgf_supermean_excess,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_cgf_noncoverage_excess,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_eb_ht_supermean_excess,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_eb_ht_noncoverage_excess,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_eb_opt_mean_one,384,2.220446049250313e-16,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_E_eb_opt_noncoverage_excess,384,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_paired_exact_two_point_CGF_identity,384,4.440892098500626e-16,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_signed_support,32,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_probability_mass,32,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_patient_predictability,192,5.551115123125783e-17,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_HT_signed_identity,192,2.7755575615628914e-17,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_HT_unbiased,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_HT_Vhat_unbiased,192,3.1763735522036263e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_HT_bracket,192,8.766791004082009e-20,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_fixed_signed_identity,192,1.3877787807814457e-17,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_fixed_unbiased,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_fixed_Vhat_unbiased,192,9.402065714522734e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_fixed_bracket,192,2.0159384144652348e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_adaptive_signed_identity,192,5.551115123125783e-17,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_adaptive_unbiased,192,6.938893903907228e-18,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_adaptive_Vhat_unbiased,192,3.7184746384463785e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_adaptive_bracket,192,6.272278974418094e-19,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_zero_mean_one,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_zero_noncoverage_excess,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_control_mean_one,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_control_noncoverage_excess,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_mix_mean_one,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_mix_noncoverage_excess,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_cgf_supermean_excess,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_cgf_noncoverage_excess,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_eb_ht_supermean_excess,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_eb_ht_noncoverage_excess,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_eb_opt_mean_one,192,2.220446049250313e-16,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_E_eb_opt_noncoverage_excess,192,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_overlap_and_certainty_exact_two_point_CGF_identity,192,3.3306690738754696e-16,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_FP_FN_annulus_8_20_D,36,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MILP_vs_2^n_annulus_8_20_D,36,4.996003610813204e-16,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_FP_FN_clinical_0_20_D,36,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MILP_vs_2^n_clinical_0_20_D,36,1.2934098236883074e-14,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_FP_FN_clinical_0_20_mSIGHT_Delta_T_to_B,36,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MILP_vs_2^n_clinical_0_20_mSIGHT_Delta_T_to_B,36,1.4654943925052066e-14,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+mSIGHT_restricted_states_46f40aa2c186,3403,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+mSIGHT_uncut_46f40aa2c186,3403,8.326672684688674e-17,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_signed_node_HT_annulus_8_20,2048,4.440892098500626e-16,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_joint_contrast_annulus_8_20_D,24576,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_signed_node_HT_clinical_0_20,2048,6.410345344820545e-18,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_joint_contrast_clinical_0_20_D,24576,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+2^n_joint_contrast_clinical_0_20_mSIGHT_Delta_T_to_B,24576,0.0,9.999e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+All_112pts_annulus_8_20_D_pair_identity,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+All_112pts_annulus_8_20_D_support,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+All_112pts_clinical_0_20_D_pair_identity,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+All_112pts_clinical_0_20_D_support,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+All_112pts_clinical_0_20_mSIGHT_Delta_T_to_B_support,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lung_20cores_clinical_0_20_D_pair_identity,280,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Lung_20cores_clinical_0_20_D_support,280,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_annulus_8_20_D_actual_T_half_count,686,9.8879238130678e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_annulus_8_20_D_actual_T_youden_z,686,9.8879238130678e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_annulus_8_20_D_vm_CD3_half_count,686,9.8879238130678e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_annulus_8_20_D_vm_CD3_youden_z,686,9.8879238130678e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_annulus_8_20_D_actual_T_top_k,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_annulus_8_20_D_morph_center_top_k,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_annulus_8_20_D_projected_T_top_k,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_annulus_8_20_D_vm_CD3_top_k,686,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+field_enclosures_All_112pts_annulus_8_20_D,8232,8.326672684688674e-17,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_clinical_0_20_D_actual_T_half_count,686,9.93129189996722e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_clinical_0_20_D_actual_T_youden_z,686,9.812029660993815e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_clinical_0_20_D_vm_CD3_half_count,686,9.812029660993815e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_clinical_0_20_D_vm_CD3_youden_z,686,9.93129189996722e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+field_enclosures_All_112pts_clinical_0_20_D,8232,9.71445146547012e-17,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_clinical_0_20_mSIGHT_Delta_T_to_B_actual_T_youden_z,686,9.93129189996722e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_clinical_0_20_mSIGHT_Delta_T_to_B_vm_CD3_top_k,686,9.8879238130678e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+cache_clinical_0_20_mSIGHT_Delta_T_to_B_vm_CD3_youden_z,686,9.8879238130678e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+field_enclosures_All_112pts_clinical_0_20_mSIGHT_Delta_T_to_B,8232,9.71445146547012e-17,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+field_enclosures_Lung_20cores_clinical_0_20_D,33600,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_geometry_All_112pts/annulus_8_20/D,8918,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_geometry_All_112pts/clinical_0_20/D,8918,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_geometry_All_112pts/clinical_0_20/mSIGHT_Delta_T_to_B,8918,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_geometry_Lung_20cores/clinical_0_20/D,33880,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_relaxations_vs_exhaustive_support_All_112pts,453,0.0,0.0,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+discrete_enclosures_All_112pts_annulus_8_20_D,8232,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+discrete_enclosures_All_112pts_clinical_0_20_D,8232,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+discrete_enclosures_All_112pts_clinical_0_20_mSIGHT_Delta_T_to_B,8232,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+discrete_enclosures_Lung_20cores_clinical_0_20_D,33600,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT_vs_LN_benign', 'cohort', 'annulus_8_20', 'D')",13,4.163336342344337e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT_vs_LN_benign', 'cohort', 'annulus_8_20', 'D')",12,6.661338147750939e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT_vs_LN_benign', 'paired', 'annulus_8_20', 'D')",13,2.0816681711721685e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT_vs_LN_benign', 'paired', 'annulus_8_20', 'D')",12,3.3306690738754696e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('LN_met_vs_LN_benign', 'cohort', 'annulus_8_20', 'D')",13,1.9081958235744878e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('LN_met_vs_LN_benign', 'cohort', 'annulus_8_20', 'D')",12,6.661338147750939e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('LN_met_vs_LN_benign', 'paired', 'annulus_8_20', 'D')",13,2.168404344971009e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('LN_met_vs_LN_benign', 'paired', 'annulus_8_20', 'D')",12,4.440892098500626e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'cohort', 'annulus_8_20', 'D')",13,4.163336342344337e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'cohort', 'annulus_8_20', 'D')",12,5.551115123125783e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'paired', 'annulus_8_20', 'D')",13,2.42861286636753e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'paired', 'annulus_8_20', 'D')",12,8.881784197001252e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('Schurch_front_vs_Orion_bulk', 'cohort', 'annulus_8_20', 'D')",13,5.551115123125783e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('Schurch_front_vs_Orion_bulk', 'cohort', 'annulus_8_20', 'D')",12,6.661338147750939e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT_vs_LN_benign', 'cohort', 'clinical_0_20', 'D')",13,6.938893903907228e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT_vs_LN_benign', 'cohort', 'clinical_0_20', 'D')",12,8.881784197001252e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT_vs_LN_benign', 'paired', 'clinical_0_20', 'D')",13,1.734723475976807e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT_vs_LN_benign', 'paired', 'clinical_0_20', 'D')",12,4.440892098500626e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('LN_met_vs_LN_benign', 'cohort', 'clinical_0_20', 'D')",13,4.336808689942018e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('LN_met_vs_LN_benign', 'cohort', 'clinical_0_20', 'D')",12,7.771561172376096e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('LN_met_vs_LN_benign', 'paired', 'clinical_0_20', 'D')",13,2.2985086056692694e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('LN_met_vs_LN_benign', 'paired', 'clinical_0_20', 'D')",12,5.551115123125783e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'cohort', 'clinical_0_20', 'D')",13,5.551115123125783e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'cohort', 'clinical_0_20', 'D')",12,9.992007221626409e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'paired', 'clinical_0_20', 'D')",13,3.469446951953614e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'paired', 'clinical_0_20', 'D')",12,5.551115123125783e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('Schurch_front_vs_Orion_bulk', 'cohort', 'clinical_0_20', 'D')",13,4.85722573273506e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('Schurch_front_vs_Orion_bulk', 'cohort', 'clinical_0_20', 'D')",12,7.771561172376096e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT_vs_LN_benign', 'cohort', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",13,2.3852447794681098e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT_vs_LN_benign', 'cohort', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",12,8.881784197001252e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT_vs_LN_benign', 'paired', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",13,1.3877787807814457e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT_vs_LN_benign', 'paired', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",12,8.881784197001252e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('LN_met_vs_LN_benign', 'cohort', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",13,3.122502256758253e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('LN_met_vs_LN_benign', 'cohort', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",12,7.771561172376096e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('LN_met_vs_LN_benign', 'paired', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",13,4.163336342344337e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('LN_met_vs_LN_benign', 'paired', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",12,1.1102230246251565e-15,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'cohort', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",13,2.3418766925686896e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'cohort', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",12,1.1102230246251565e-15,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'paired', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",13,4.163336342344337e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('PT+LN_met_vs_LN_benign+LN_met_adjacent', 'paired', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",12,1.1102230246251565e-15,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('Schurch_front_vs_Orion_bulk', 'cohort', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",13,1.942890293094024e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('Schurch_front_vs_Orion_bulk', 'cohort', 'clinical_0_20', 'mSIGHT_Delta_T_to_B')",12,8.881784197001252e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"nested_estimate_('LUSC_vs_LUAD', 'cohort', 'clinical_0_20', 'D')",121,1.1102230246251565e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+"signed_enclosure_('LUSC_vs_LUAD', 'cohort', 'clinical_0_20', 'D')",120,2.7755575615628914e-16,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+CRC_HT_E_eb_opt_top_k_0.2,10000,0.0,1e-10,0,True,top_k,0.2,0.998,0.15620221225690883,0.0,0.9174,0.2919,0.2919,0.0
+CRC_HT_E_eb_opt_youden_z_0.2,10000,0.0,1e-10,0,True,youden_z,0.2,0.998,0.15620221225690883,0.0,0.9138,0.2919,0.2919,0.0
+CRC_HT_E_eb_opt_top_k_0.3,10000,0.0,1e-10,0,True,top_k,0.3,0.9972,0.0995553044073717,0.0,1.0,0.8314,0.8314,0.0
+CRC_HT_E_eb_opt_youden_z_0.3,10000,0.0,1e-10,0,True,youden_z,0.3,0.9972,0.0995553044073717,0.0,1.0,0.8314,0.8314,0.0
+R37_quadrant_um,15560,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+R37_native_um,15560,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+R37_source_integer_pixel_coordinates,15560,7.275957614183426e-12,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Orion_CD3_vs_CD20_512px_crop_grid_full_shared_side_D_pair_identity,83,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Orion_CD3_vs_CD20_512px_crop_grid_full_shared_side_D_support,83,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Orion_CD3_vs_CD20_DP_vs_MILP_enclosure,249,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Orion_CD3_vs_CD20_DP_vs_2^n,180,0.0,9.99e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+field_enclosures_Orion_CD3_vs_CD20_512px_crop_grid_full_shared_side_D,249,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_geometry_Orion_CD3_vs_CD20/512px_crop_grid_full_shared_side/D,332,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_relaxations_vs_exhaustive_support_Orion_CD3_vs_CD20,69,0.0,0.0,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Orion_CK_vs_CD3_512px_crop_grid_full_shared_side_D_pair_identity,83,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Orion_CK_vs_CD3_512px_crop_grid_full_shared_side_D_support,83,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Orion_CK_vs_CD3_DP_vs_MILP_enclosure,83,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Orion_CK_vs_CD3_DP_vs_2^n,60,0.0,9.99e-16,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+field_enclosures_Orion_CK_vs_CD3_512px_crop_grid_full_shared_side_D,83,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_geometry_Orion_CK_vs_CD3/512px_crop_grid_full_shared_side/D,166,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+M9_relaxations_vs_exhaustive_support_Orion_CK_vs_CD3,69,0.0,0.0,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+contrast_enclosures_readback,372,0.0,1e-08,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+A_minus_B_readback,372,1.5543122344752192e-15,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+consistent_stages,768,4.163336342344337e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+CRC_sensitivity_flat_patient,2,2.7755575615628914e-17,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Holm_step_down_true,372,0.0,1e-14,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Holm_step_down_pred,372,0.0,1e-14,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+GPPI_mean_contrast,768,1.3823577699190182e-17,1e-14,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MCSE_ratio_contrast,768,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+expected_cost_contrast,768,5.551115123125783e-17,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MC_moments_contrast,768,8.673617379884035e-19,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_contrast_e,4608,9.094947017729282e-13,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_contrast_e,768,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_contrast_ht_e,4608,9.094947017729282e-13,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_contrast_ht_e,768,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_contrast_eb,4608,9.094947017729282e-13,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_contrast_eb,768,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_contrast_cgf,4608,0.0,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_contrast_cgf,768,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_contrast_eb_opt,4608,9.094947017729282e-13,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_contrast_eb_opt,768,8.158621347953421e-18,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_contrast_wald,4608,1.8189894035458565e-12,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_contrast_wald,768,1.0000409788463172e-16,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+GPPI_mean_regions,12,1.7076184216646695e-18,1e-14,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MCSE_ratio_regions,12,0.0,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+expected_cost_regions,12,5.551115123125783e-17,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+MC_moments_regions,12,1.0842021724855044e-19,1e-12,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_regions_e,72,0.0,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_regions_e,12,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_regions_ht_e,72,0.0,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_regions_ht_e,12,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_regions_eb,72,0.0,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_regions_eb,12,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_regions_cgf,72,0.0,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_regions_cgf,12,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_regions_eb_opt,72,8.881784197001252e-16,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_regions_eb_opt,12,0.0,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+empirical_counts_regions_wald,72,9.094947017729282e-13,1e-10,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
+direction_partition_regions_wald,12,2.2036409155767878e-17,1e-13,0,True,NA,NA,NA,NA,NA,NA,NA,NA,NA
