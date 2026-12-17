@@ -1,8 +1,7 @@
 cff-version: 1.2.0
 message: Please cite this software if you use it in your research.
 type: software
-title: 'Certify-then-Recover: Certifying and recovering spatial cell mixing from virtual immunostains
-  through probability-based tissue verification'
+title: 'Certify-then-Recover: Certifying and recovering spatial cell mixing from virtual immunostains'
 version: 1.0.0
 repository-code: https://github.com/Carl6231/certify-then-recover
 license: MIT

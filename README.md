@@ -2,7 +2,7 @@
 
 ![A virtual stain reverses the sign of mixing. Identification bounds show the ambiguity, and whole-field verification estimates cohort mixing.](figures/assets/NM_GraphicalAbstract_certify_then_recover.png)
 
-Software and derived results for **Certifying and recovering spatial cell mixing from virtual immunostains through probability-based tissue verification**.
+Software and derived results for **Certifying and recovering spatial cell mixing from virtual immunostains**.
 
 A stain can count both cell types correctly and still reverse the direction of spatial mixing. On a fixed graph, $D$ is the fraction of edges joining unlike cells minus its expectation under random relabelling at the same cell counts. Positive values indicate mixing and negative values indicate segregation.
 
